@@ -1,4 +1,4 @@
-# Welcome to the SuperStates-Mod-EU4 wiki!
+# Welcome to the SuperStates Mod for Europa Universalis IV wiki!
 ![download](https://github.com/KeoniPhoenix/SuperStates-Mod-EU4/assets/22733099/fdd25a8c-3adc-43cf-9c05-1af69b2eaffc)
 
 This wiki will be a work in progress but it shall include list of modifications to Europa Universalis IV but it will not have an exhausted list of unmodified parts of EU4 that can already be accessed in the [EU4 Wiki](https://eu4.paradoxwikis.com/Europa_Universalis_4_Wiki).
