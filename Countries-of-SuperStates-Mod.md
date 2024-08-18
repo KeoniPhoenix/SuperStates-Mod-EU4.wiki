@@ -315,61 +315,61 @@ DPO - Disconnected Pope (Not Enabled)
 
 ### United States region Releasable Nations
 
-ABS - Absaroka
-CJN - Acadiana
-ALU - Aleutia
-BAZ - Baja Arizona
-KBI - Beaver Island (Michigan)
-BOT - Boston
-KYS - Conch
-CCK - Cook (Chicago, IL)
-CIM - Cimarron
-COM - Comanche
-CPP - Chippewa
-ESX - Essex (Massachusetts)
-EFL - East Florida
-ETX - East Texas
-FKL - Franklin
-FOG - Forgottonia
-JEF - Jefferson
-KOO - Kootenai
-LVS - Las Vegas
-LNC - Lincoln
-LPN - Lipan
-LLI - Long Island (New York)
-OZK - McDonald (Missouri)
-MIM - Miami (Florida)
-MMD - Montgomery (Maryland)
-MSK - Muskogee
-MSL - Nantucket
-NTQ - Natagua
-NCN - New Connecticut (Currently disabled)
-OLE - New Orleans (Currently disabled)
-NSH - New Shoreham
-WNY - Niagara (Western New York)
-NCK - Nickajack
-NCO - Northern Colorado
-NTX - North Texas
-NVI - Northern Virginia
-NYC - New York City
-PHL - Philadelphia (Pennsylvania)
-SFB - San Francisco Bay
-SJV - San Joaquin Valley
-SEQ - Sequoyah
-SFL - South Florida
-SGR - South Georgia
-ILS - South Illinois (Little Egypt)
-SNJ - South Jersey
-SUT - South Utah
-SCL - Southern California
-YPR - Superior
-TRN - Transylvania
-WFL - West Florida
-WMA - West Massachusetts
-WML - West Maryland
-WMO - Westmoreland
-WSC - West Carolina
-WSK - West Kansas
-WNB - West Nebraska
-WTN - West Tennessee
-YZU - Yazoo
+* ABS - Absaroka
+* CJN - Acadiana
+* ALU - Aleutia
+* BAZ - Baja Arizona
+* KBI - Beaver Island (Michigan)
+* BOT - Boston
+* KYS - Conch
+* CCK - Cook (Chicago, IL)
+* CIM - Cimarron
+* COM - Comanche
+* CPP - Chippewa
+* ESX - Essex (Massachusetts)
+* EFL - East Florida
+* ETX - East Texas
+* FKL - Franklin
+* FOG - Forgottonia
+* JEF - Jefferson
+* KOO - Kootenai
+* LVS - Las Vegas
+* LNC - Lincoln
+* LPN - Lipan
+* LLI - Long Island (New York)
+* OZK - McDonald (Missouri)
+* MIM - Miami (Florida)
+* MMD - Montgomery (Maryland)
+* MSK - Muskogee
+* MSL - Nantucket
+* NTQ - Natagua
+* NCN - New Connecticut (Currently disabled)
+* OLE - New Orleans (Currently disabled)
+* NSH - New Shoreham
+* WNY - Niagara (Western New York)
+* NCK - Nickajack
+* NCO - Northern Colorado
+* NTX - North Texas
+* NVI - Northern Virginia
+* NYC - New York City
+* PHL - Philadelphia (Pennsylvania)
+* SFB - San Francisco Bay
+* SJV - San Joaquin Valley
+* SEQ - Sequoyah
+* SFL - South Florida
+* SGR - South Georgia
+* ILS - South Illinois (Little Egypt)
+* SNJ - South Jersey
+* SUT - South Utah
+* SCL - Southern California
+* YPR - Superior
+* TRN - Transylvania
+* WFL - West Florida
+* WMA - West Massachusetts
+* WML - West Maryland
+* WMO - Westmoreland
+* WSC - West Carolina
+* WSK - West Kansas
+* WNB - West Nebraska
+* WTN - West Tennessee
+* YZU - Yazoo
